@@ -1,0 +1,14 @@
+# Large local asset archives (load via in-game ZIP picker instead)
+*.zip
+
+# Python bot runtime
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+bot/submissions.jsonl
+
+# OS junk
+.DS_Store
+Thumbs.db
